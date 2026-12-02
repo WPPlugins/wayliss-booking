@@ -1,0 +1,37 @@
+{
+  "translation-revision-date": "2026-11-26 12:00+000WP-CLI 2.12.0",
+  "generator": "WP-CLI\/2.12.0",
+  "source": "blocks\/booking\/index.js",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": { "domain": "messages", "lang": "fr_FR", "plural-forms": "nplurals=2; plural=n > 1;" },
+      "WAYLISS Booking": ["WAYLISS Booking"],
+      "Display": ["Affichage"],
+      "Smart Link": ["Smart Link"],
+      "Language": ["Langue"],
+      "Button label": ["Libell\u00e9 du bouton"],
+      "Main Booking Link": ["Booking Link principal"],
+      "Applied to the booking page opened by the link. The embedded form follows the language set in your WAYLISS space.": [
+        "Appliqu\u00e9e \u00e0 la page de r\u00e9servation ouverte par le lien. Le formulaire int\u00e9gr\u00e9 suit la langue r\u00e9gl\u00e9e dans votre espace WAYLISS."
+      ],
+      "Default language": ["Langue par d\u00e9faut"],
+      "French": ["Fran\u00e7ais"],
+      "English": ["Anglais"],
+      "Arabic": ["Arabe"],
+      "Open the settings": ["Ouvrir les r\u00e9glages"],
+      "Embedded form": ["Formulaire int\u00e9gr\u00e9"],
+      "Book my transfer": ["Organiser mon transport"],
+      "Button (opens the form in a window)": ["Bouton (ouvre le formulaire dans une fen\u00eatre)"],
+      "Link": ["Lien"],
+      "This site is not allowed to embed the form: a button opening the booking page is displayed instead.": [
+        "Ce site n\u2019est pas autoris\u00e9 \u00e0 int\u00e9grer le formulaire : un bouton qui ouvre la page de r\u00e9servation est affich\u00e9 \u00e0 la place."
+      ],
+      "unavailable": ["indisponible"],
+      "Booking Link": ["Booking Link"],
+      "Connect this site to WAYLISS first (Settings \u2192 WAYLISS Booking).": [
+        "Connectez d\u2019abord ce site \u00e0 WAYLISS (R\u00e9glages \u2192 WAYLISS Booking)."
+      ]
+    }
+  }
+}

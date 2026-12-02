@@ -1,0 +1,38 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wayliss-booking/booking",
+  "version": "1.0.0",
+  "title": "WAYLISS Booking",
+  "category": "widgets",
+  "icon": "car",
+  "description": "Transfer request button, embedded form or link of your WAYLISS Booking Link.",
+  "keywords": ["transfer", "booking", "transport", "wayliss"],
+  "textdomain": "wayliss-booking",
+  "attributes": {
+    "mode": {
+      "type": "string",
+      "enum": ["button", "form", "link"],
+      "default": "button"
+    },
+    "link": {
+      "type": "string",
+      "default": ""
+    },
+    "lang": {
+      "type": "string",
+      "default": ""
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["left", "center", "right", "wide"]
+  },
+  "editorScript": "file:./index.js",
+  "style": "wayliss-booking-frontend",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,529 @@
+# Copyright (C) 2026 WAYLISS
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WAYLISS Booking 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wayliss-booking\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-26T11:50:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wayliss-booking\n"
+
+#. Plugin Name of the plugin
+#: wayliss-booking.php
+#: includes/class-wayliss-booking-admin.php:42
+#: includes/class-wayliss-booking-admin.php:43
+#: includes/class-wayliss-booking-admin.php:403
+#: blocks/booking/index.js:126
+msgid "WAYLISS Booking"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wayliss-booking.php
+msgid "https://wayliss.com/fr/integrations"
+msgstr ""
+
+#. Description of the plugin
+#: wayliss-booking.php
+msgid "Add the WAYLISS Booking Link to your site: transfer request button, embedded form, link or floating button, connected with a pairing code from your WAYLISS space."
+msgstr ""
+
+#. Author of the plugin
+#: wayliss-booking.php
+msgid "WAYLISS"
+msgstr ""
+
+#. Author URI of the plugin
+#: wayliss-booking.php
+msgid "https://wayliss.com"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:57
+msgid "Settings"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:99
+#: includes/class-wayliss-booking-render.php:255
+msgid "Floating button"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:100
+#: blocks/booking/index.js:61
+msgid "Display"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:101
+msgid "Position"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:102
+#: blocks/booking/index.js:74
+msgid "Smart Link"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:103
+#: blocks/booking/index.js:83
+msgid "Language"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:104
+#: blocks/booking/index.js:97
+msgid "Button label"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:106
+msgid "Options"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:107
+msgid "Credit link"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:108
+msgid "Daily check"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:123
+msgid "A button fixed in a corner of every page of the site."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:133
+msgid "Show the floating button on every page"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:141
+msgid "Bottom right"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:142
+msgid "Bottom left"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:156
+#: blocks/booking/index.js:28
+msgid "Main Booking Link"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:172
+#: blocks/booking/index.js:86
+msgid "Applied to the booking page opened by the link. The embedded form follows the language set in your WAYLISS space."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:185
+#: blocks/booking/index.js:41
+msgid "Default language"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:199
+#: blocks/booking/index.js:22
+msgid "French"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:200
+#: blocks/booking/index.js:23
+msgid "English"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:201
+#: blocks/booking/index.js:24
+msgid "Arabic"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:223
+msgid "Show a « Powered by WAYLISS » link under the button and the form (off by default)"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:234
+msgid "Check the installation and refresh the configuration once a day (WP-Cron)"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:245
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:310
+msgid "The site is connected to WAYLISS."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:311
+msgid "The site is disconnected and the access token was deleted."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:312
+msgid "The site is disconnected locally, but WAYLISS could not be reached: also revoke the connection in your WAYLISS space (Integrations)."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:313
+msgid "Configuration refreshed."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:314
+msgid "The configuration could not be loaded."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:315
+msgid "Installation check done."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:316
+msgid "The pairing code has 12 characters (XXXX-XXXX-XXXX)."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:317
+msgid "The address of this site could not be determined."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:318
+msgid "This pairing code is invalid, expired or already used. Generate a new one in your WAYLISS space."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:319
+msgid "WAYLISS refused the request. Check that the site address uses https."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:320
+msgid "This code does not allow connecting a WordPress site."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:321
+msgid "The WAYLISS service could not be found. Check the API address."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:322
+msgid "The Booking Link is not active for this property, or the connection limit is reached."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:323
+msgid "Too many attempts. Try again in an hour."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:324
+msgid "WAYLISS could not be reached. Try again in a few minutes."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:325
+msgid "Unexpected answer from WAYLISS. Try again in a few minutes."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:336
+msgid "The connection was revoked in the WAYLISS space: nothing is displayed to visitors. Disconnect, then connect again with a new pairing code."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:337
+msgid "This connection is not allowed to read the Booking Link: nothing is displayed to visitors."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:338
+msgid "The Booking Link is not active (or suspended) for this property: nothing is displayed to visitors."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:339
+msgid "WAYLISS is limiting requests for now; the last known configuration is used."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:340
+msgid "WAYLISS cannot be reached right now; the last known configuration is used."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:341
+msgid "WAYLISS answered with an error; the last known configuration is used."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:342
+msgid "The configuration received from WAYLISS is incomplete; the last known configuration is used."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:364
+msgid "WAYLISS Booking:"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:367
+#: blocks/booking/index.js:136
+msgid "Open the settings"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:413
+msgid "Connection"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:415
+msgid "In your WAYLISS space, open Integrations, choose WordPress and generate a pairing code (valid 10 minutes). Paste it below."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:416
+msgid "No data is sent to WAYLISS before you connect the site."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:418
+msgid "This site does not use https: WAYLISS only accepts https sites for the embedded form."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:423
+msgid "Pairing code"
+msgstr ""
+
+#. translators: %s: site address.
+#: includes/class-wayliss-booking-admin.php:426
+#, php-format
+msgid "Site connected: %s"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:428
+msgid "Connect"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:432
+msgid "Property"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:433
+msgid "Site"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:434
+msgid "Access token"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:435
+msgid "Connected on"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:442
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:442
+msgid "Disconnect this site from WAYLISS? The Booking Link will no longer be displayed."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:477
+msgid "Booking Link configuration"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:479
+msgid "The configuration is not available."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:487
+#: includes/class-wayliss-booking-admin.php:503
+msgid "Name"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:488
+msgid "Colour"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:489
+msgid "Languages"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:490
+msgid "Booking page"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:491
+#: includes/class-wayliss-booking-render.php:253
+#: blocks/booking/index.js:65
+msgid "Embedded form"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:491
+msgid "Allowed for this site"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:491
+msgid "Not allowed for this site"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:492
+msgid "Last refresh"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:496
+msgid "This site is not declared in the allowed sites of your Booking Link: the embedded form and the window are replaced by a button that opens the booking page. Add this site in your WAYLISS space (Booking Link → Website), then click Refresh."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:499
+msgid "Smart Links"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:501
+msgid "No Smart Link yet."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:503
+msgid "Code"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:503
+msgid "Status"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:505
+msgid "Active"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:505
+msgid "Inactive"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:511
+msgid "Refresh"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:520
+msgid "Installation check"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:521
+msgid "WAYLISS opens the home page of the site and looks for the button, the form or the floating button (the link mode alone is not detected)."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:524
+msgid "Installed: the Booking Link is detected on the home page."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:525
+msgid "Not detected on the home page. Add the block or the shortcode to the home page, or enable the floating button."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:526
+msgid "Incomplete code, or code of another address."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:527
+msgid "WAYLISS could not open the home page (https, public address)."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:528
+msgid "The check could not be done."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:529
+msgid "Unexpected answer."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:541
+msgid "Check the installation"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:549
+msgid "How to display the Booking Link"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:551
+msgid "Block editor: add the « WAYLISS Booking » block and choose the mode, Smart Link, language and label."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:552
+msgid "Shortcode (classic editor, page builders):"
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:553
+msgid "Floating button: enable it above."
+msgstr ""
+
+#: includes/class-wayliss-booking-admin.php:555
+msgid "If your site sends a Content-Security-Policy header, allow https://wayliss.com in script-src, frame-src and connect-src."
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:57
+#: blocks/booking/index.js:100
+msgid "Book my transfer"
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:236
+msgid "Powered by WAYLISS"
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:252
+#: blocks/booking/index.js:64
+msgid "Button (opens the form in a window)"
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:254
+#: blocks/booking/index.js:66
+msgid "Link"
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:260
+msgid "The WAYLISS transfer request form will be displayed here."
+msgstr ""
+
+#. translators: %s: display mode.
+#: includes/class-wayliss-booking-render.php:264
+#, php-format
+msgid "WAYLISS Booking — %s"
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:267
+#: blocks/booking/index.js:111
+msgid "This site is not allowed to embed the form: a button opening the booking page is displayed instead."
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:284
+msgid "WAYLISS Booking: this site is not connected yet. Enter a pairing code in Settings → WAYLISS Booking."
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:286
+msgid "WAYLISS Booking: the connection was revoked in the WAYLISS space. Connect the site again."
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:288
+msgid "WAYLISS Booking: the Booking Link is not active for this property."
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:290
+msgid "WAYLISS Booking: the configuration cannot be loaded right now."
+msgstr ""
+
+#: includes/class-wayliss-booking-render.php:292
+msgid "(visible to administrators only)"
+msgstr ""
+
+#: blocks/booking/index.js:35
+msgid "unavailable"
+msgstr ""
+
+#: blocks/booking/index.js:59
+msgid "Booking Link"
+msgstr ""
+
+#: blocks/booking/index.js:127
+msgid "Connect this site to WAYLISS first (Settings → WAYLISS Booking)."
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block title"
+msgid "WAYLISS Booking"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block description"
+msgid "Transfer request button, embedded form or link of your WAYLISS Booking Link."
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "transfer"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "booking"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "transport"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "wayliss"
+msgstr ""
